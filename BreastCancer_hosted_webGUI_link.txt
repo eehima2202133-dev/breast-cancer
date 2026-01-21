@@ -1,0 +1,6 @@
+Name: EHIMA EMMANUEL UTOMI
+Matric Number: 22CG031852
+Machine Learning Algorithm Used: Logistic Regression
+Model Persistence Method Used: Joblib
+Live URL of the hosted application: https://breast-cancer-c1bf.onrender.com
+GitHub Repository Link: https://github.com/eehima2202133-dev/breast-cancer.git
